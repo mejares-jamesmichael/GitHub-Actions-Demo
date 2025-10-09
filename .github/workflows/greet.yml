@@ -1,5 +1,8 @@
 name: Greet New Issues
 
+permissions:
+  issues: write
+
 # Run when someone creates an issue
 on:
   issues:
