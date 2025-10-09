@@ -1,0 +1,24 @@
+name: Greet New Issues
+
+# Run when someone creates an issue
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  greet:
+    name: Welcome User
+    runs-on: ubuntu-latest
+    
+    steps:
+      # Post a friendly comment
+      - name: Post welcome comment
+        uses: actions/github-script@v6
+        with:
+          script: |
+            github.rest.issues.createComment({
+              issue_number: context.issue.number,
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              body: '👋 Thanks for opening this issue! We will look into it soon.'
+            })
