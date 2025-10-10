@@ -1,0 +1,24 @@
+{
+  "name": "github-actions-demo",
+  "version": "1.0.0",
+  "description": "GitHub Actions Demo | App Dev",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mejares-jamesmichael/GitHub-Actions-Demo.git"
+  },
+  "keywords": ["github-actions", "ci-cd", "demo"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mejares-jamesmichael/GitHub-Actions-Demo/issues"
+  },
+  "homepage": "https://github.com/mejares-jamesmichael/GitHub-Actions-Demo#readme",
+  "devDependencies": {
+    "vite": "^7.1.9"
+  }
+}
