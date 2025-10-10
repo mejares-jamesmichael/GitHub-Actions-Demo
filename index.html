@@ -4,49 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GitHub Actions Demo</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 800px;
-            margin: 50px auto;
-            padding: 20px;
-            background: #f5f5f5;
-        }
-        .container {
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #2c3e50;
-        }
-        .badge {
-            display: inline-block;
-            padding: 5px 10px;
-            background: #28a745;
-            color: white;
-            border-radius: 4px;
-            margin: 10px 0;
-        }
-    </style>
+    <link rel="stylesheet" href="/src/style.css">
 </head>
 <body>
     <div class="container">
-        <h1>🚀 GitHub Actions Demo</h1>
-        <div class="badge">✓ Deployed with GitHub Actions</div>
-        <p>This is a simple Node.js project demonstrating CI/CD with GitHub Actions and GitHub Pages.</p>
+        <h1>GitHub Actions Demo</h1>
+        <p>Basic CI/CD Demo of GitHub Actions</p>
+		<p>GitHub Actions tested locally using act</p>
+        <button id="playBtn">Click Me!</button>
         
-        <h2>Features:</h2>
-        <ul>
-            <li>Automated build and deployment</li>
-            <li>GitHub Actions workflow</li>
-            <li>Local testing with act</li>
-            <li>Hosted on GitHub Pages</li>
-        </ul>
-        
-        <div id="app"></div>
+        <video id="videoPlayer" controls>
+            <source src="media/tegaswordAkatsuki.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
     </div>
+    
     <script type="module" src="/src/main.js"></script>
 </body>
 </html>
