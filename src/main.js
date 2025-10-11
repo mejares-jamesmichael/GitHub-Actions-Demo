@@ -1,7 +1,7 @@
 import './style.css';
 
 const playBtn = document.getElementById('playBtn');
-const videoPlayer = document.getElementById('videoPlayer'
+const videoPlayer = document.getElementById('videoPlayer');
 
 playBtn.addEventListener('click', () => {
     videoPlayer.classList.add('show');
